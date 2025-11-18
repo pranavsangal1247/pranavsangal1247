@@ -1,16 +1,48 @@
-## Hi there 👋
+👋 Hi, I'm Pranav Sangal
+Data Analyst | Power BI | SQL | Excel | DAX | Reporting | Data Visualization
 
-<!--
-**pranavsangal1247/pranavsangal1247** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I transform raw data into clear, actionable insights using modern analytics tools.
 
-Here are some ideas to get you started:
+🔧 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Power BI: Data modeling, DAX, dashboards, Power Query
+
+SQL: Joins, subqueries, window functions
+
+Excel: Advanced formulas, pivot tables, automation
+
+Data Cleaning & ETL
+
+Visualization & Reporting
+
+📊 Projects
+📌 1. Power BI Sales Dashboard
+
+Dynamic visuals
+
+Actual vs Forecast
+
+Segment-wise trends
+
+📌 2. SQL Data Cleaning Project
+
+Standardized messy data
+
+Removed duplicates
+
+Built final clean dataset
+
+📌 3. Forecasting Dashboard
+
+Month-wise Actual/Forecast
+
+Multiple snapshot dates
+
+Automated using Power Query
+
+📫 Connect with Me
+
+📧 Email: pranavsangal145@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/pranav-sangal-46a62522b
+
+✨ Thank you for visiting my profile!
